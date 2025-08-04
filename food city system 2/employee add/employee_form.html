@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Form</title>
+
+
+    <!DOCTYPE html>
+    <html lang="en">
+    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Food City System</title>
+        
+        <link rel="stylesheet" href="style.css">
+        <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    </head>
+    
+    <body>
+        
+    
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #1f293a;
+                margin: 0;
+                padding: 0;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+            }
+            form {
+                background: #0a4d73;
+                padding: 20px;
+                border-radius: 8px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                width: 100%;
+                max-width: 400px;
+            }
+            input, button {
+                width: 90%;
+                margin: 10px 0;
+                padding: 10px;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+            }
+            button {
+                background-color: #007bff;
+                color: white;
+                border: none;
+                cursor: pointer;
+            }
+            button:hover {
+                background-color: #0056b3;
+            }
+        </style>
+    </head>
+    
+      <form action="add_employee.php" method="POST">
+            <h2>Add Employee</h2>
+            <input type="text" name="name" placeholder="Employee Name" required>
+            <input type="email" name="email" placeholder="Employee Email" required>
+            <input type="text" name="address" placeholder="Employee Address " required>
+            <input type="number" name="age" placeholder="  Employee age" required>  
+            <input type="text" name="no" placeholder="Employee PhoneNo" required>
+            <input type="text" name="id" placeholder="   Employee ID" required>      
+            <button type="submit">Add Employee</button>
+        </form>
+         
+
+    </body>
+    
+    </html>
+     
